@@ -1,0 +1,8 @@
+#7
+amma,9876543214,amma@gmail.com
+amshu,9876543212,amshu@gmail.com
+AnuragPatil,9876543211,anurag@gmail.com
+Deepti,9876543215,deepti@gmail.com
+himapatel,9876543216,hima1@gmail.com
+pappa,9876543213,pappa@gmail.com
+Shobith,9876543217,shobith@gmail.com
